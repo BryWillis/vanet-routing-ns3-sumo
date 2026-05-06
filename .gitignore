@@ -1,0 +1,28 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# NS-3 build artifacts
+build/
+cmake-cache/
+CMakeFiles/
+*.o
+*.so
+*.a
+*.exe
+
+# Large generated SUMO mobility files, if regenerated locally
+*.fcd.xml
+mobility.xml
+mobility.tcl
+
+# Logs
+*.log
