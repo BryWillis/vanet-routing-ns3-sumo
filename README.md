@@ -18,7 +18,7 @@ The project evaluates routing behavior across three controlled synthetic topolog
 
 ## Research Question
 
-How do vehicle speed, node density, and topology affect Packet Delivery Ratio, End-to-End Delay, and Routing Overhead for AODV, OLSR, and DSR in a simulated VANET environment?
+How do vehicle speed and traffic density affect Packet Delivery Ratio, End-to-End Delay, and Routing Overhead for the routing protocols AODV, DSR, and OLSR in a simulated VANET environment, and which protocol best balance's reliability and control cost across urban, highway, and mixed-urban scenarios?
 
 ## Metrics
 
